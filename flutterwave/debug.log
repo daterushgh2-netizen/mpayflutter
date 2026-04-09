@@ -1,0 +1,80 @@
+
+================================================================================
+DEBUG REQUEST - 2026-04-09 17:04:10
+================================================================================
+[STEP 1] Starting debug script
+[STEP 2] Base path: /home/movvack/public_html
+[STEP 3] Common file: /home/movvack/public_html/common.php
+[STEP 4] File exists: YES
+[STEP 5] Including common.php from: /home/movvack/public_html/common.php
+[STEP 6] common.php included successfully
+[STEP 7] DB object available: YES
+[STEP 8] Querying Flutterwave config
+[QUERY] SELECT vName, vValue FROM configurations_payment WHERE vName IN ('SYSTEM_PAYMENT_ENVIRONMENT', 'FLUTTERWAVE_STATUS', 'FLUTTERWAVE_PUBLIC_KEY_LIVE', 'FLUTTERWAVE_SECRET_KEY_LIVE', 'FLUTTERWAVE_ENCRYPTION_KEY_LIVE')
+[STEP 9] Query result count: 5
+  Config: FLUTTERWAVE_ENCRYPTION_KEY_LIVE = 01c7743be8974853c9df8581...
+  Config: FLUTTERWAVE_PUBLIC_KEY_LIVE = FLWPUBK-cce4c07d8e4a642b01cc639e1b94980a...
+  Config: FLUTTERWAVE_SECRET_KEY_LIVE = FLWSECK-01c7743be89725c1861d9526151bc2ca...
+  Config: FLUTTERWAVE_STATUS = Active...
+  Config: SYSTEM_PAYMENT_ENVIRONMENT = Live...
+
+[VALIDATION]
+1. Environment: Live
+2. Status: Active
+3. Public Key Length: 42
+   Public Key Value: FLWPUBK-cce4c07d8e4a642b01cc639e1b94980a-X
+4. Secret Key Length: 56
+   Secret Key Value: FLWSECK-01c7743be89725c1861d9526151bc2ca-19d731db2f5vt-X
+5. Encryption Key Length: 24
+   Encryption Key Value: 01c7743be8974853c9df8581
+
+[CHECKS]
+Status === 'Active': YES (actual: 'Active')
+Public Key not empty: YES
+Secret Key not empty: YES
+Encryption Key not empty: YES
+Encryption Key length === 24: YES (actual: 24)
+
+Overall isActive: YES - GATEWAY READY
+
+[END] Debug complete
+
+================================================================================
+DEBUG REQUEST - 2026-04-09 17:45:24
+================================================================================
+[STEP 1] Starting debug script
+[STEP 2] Base path: /home/movvack/public_html
+[STEP 3] Common file: /home/movvack/public_html/common.php
+[STEP 4] File exists: YES
+[STEP 5] Including common.php from: /home/movvack/public_html/common.php
+[STEP 6] common.php included successfully
+[STEP 7] DB object available: YES
+[STEP 8] Querying Flutterwave config
+[QUERY] SELECT vName, vValue FROM configurations_payment WHERE vName IN ('SYSTEM_PAYMENT_ENVIRONMENT', 'FLUTTERWAVE_STATUS', 'FLUTTERWAVE_PUBLIC_KEY_LIVE', 'FLUTTERWAVE_SECRET_KEY_LIVE', 'FLUTTERWAVE_ENCRYPTION_KEY_LIVE')
+[STEP 9] Query result count: 5
+  Config: FLUTTERWAVE_ENCRYPTION_KEY_LIVE = 01c7743be8974853c9df8581...
+  Config: FLUTTERWAVE_PUBLIC_KEY_LIVE = FLWPUBK-cce4c07d8e4a642b01cc639e1b94980a...
+  Config: FLUTTERWAVE_SECRET_KEY_LIVE = FLWSECK-01c7743be89725c1861d9526151bc2ca...
+  Config: FLUTTERWAVE_STATUS = Active...
+  Config: SYSTEM_PAYMENT_ENVIRONMENT = Live...
+
+[VALIDATION]
+1. Environment: Live
+2. Status: Active
+3. Public Key Length: 42
+   Public Key Value: FLWPUBK-cce4c07d8e4a642b01cc639e1b94980a-X
+4. Secret Key Length: 56
+   Secret Key Value: FLWSECK-01c7743be89725c1861d9526151bc2ca-19d731db2f5vt-X
+5. Encryption Key Length: 24
+   Encryption Key Value: 01c7743be8974853c9df8581
+
+[CHECKS]
+Status === 'Active': YES (actual: 'Active')
+Public Key not empty: YES
+Secret Key not empty: YES
+Encryption Key not empty: YES
+Encryption Key length === 24: YES (actual: 24)
+
+Overall isActive: YES - GATEWAY READY
+
+[END] Debug complete

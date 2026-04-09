@@ -1,0 +1,1020 @@
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 16:17:10
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=200&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&ePaymentOption=Card&vPayMethod=Instant&SYSTEM_TYPE=APP&vCurrentTime=2026-04-09+16%3A19%3A39&CUS_APP_TYPE=Ride-Delivery-UberX&CUS_PACKAGE_TYPE=SHARK&CUS_PARENT_UFX_CATID=0&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"200","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","ePaymentOption":"Card","vPayMethod":"Instant","SYSTEM_TYPE":"APP","vCurrentTime":"2026-04-09 16:19:39","CUS_APP_TYPE":"Ride-Delivery-UberX","CUS_PACKAGE_TYPE":"SHARK","CUS_PARENT_UFX_CATID":"0","iServiceId":"12","PHPSESSID":"a1a5e0c1bceed414eeebd0d35f26a73c"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 200
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 200 GHS
+  After user ratio conversion: 200
+  After default ratio conversion: 200
+  Final Amount: 200 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":200,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"Flutterwave payment gateway is not active or not fully configured."}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: Flutterwave payment gateway is not active or not fully configured.
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 16:18:38
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=400&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&ePaymentOption=Card&vPayMethod=Instant&SYSTEM_TYPE=APP&vCurrentTime=2026-04-09+16%3A21%3A08&CUS_APP_TYPE=Ride-Delivery-UberX&CUS_PACKAGE_TYPE=SHARK&CUS_PARENT_UFX_CATID=0&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"400","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","ePaymentOption":"Card","vPayMethod":"Instant","SYSTEM_TYPE":"APP","vCurrentTime":"2026-04-09 16:21:08","CUS_APP_TYPE":"Ride-Delivery-UberX","CUS_PACKAGE_TYPE":"SHARK","CUS_PARENT_UFX_CATID":"0","iServiceId":"12","PHPSESSID":"8f321c54cc256164e6c3c50f042a3ef8"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 400
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 400 GHS
+  After user ratio conversion: 400
+  After default ratio conversion: 400
+  Final Amount: 400 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":400,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"Flutterwave payment gateway is not active or not fully configured."}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: Flutterwave payment gateway is not active or not fully configured.
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 16:21:14
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=200&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&ePaymentOption=Card&vPayMethod=Instant&SYSTEM_TYPE=APP&vCurrentTime=2026-04-09+16%3A23%3A43&CUS_APP_TYPE=Ride-Delivery-UberX&CUS_PACKAGE_TYPE=SHARK&CUS_PARENT_UFX_CATID=0&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"200","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","ePaymentOption":"Card","vPayMethod":"Instant","SYSTEM_TYPE":"APP","vCurrentTime":"2026-04-09 16:23:43","CUS_APP_TYPE":"Ride-Delivery-UberX","CUS_PACKAGE_TYPE":"SHARK","CUS_PARENT_UFX_CATID":"0","iServiceId":"12","PHPSESSID":"a61c56f09013ab66104ff00c2d407d4e"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 200
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 200 GHS
+  After user ratio conversion: 200
+  After default ratio conversion: 200
+  Final Amount: 200 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":200,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"Flutterwave payment gateway is not active or not fully configured."}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: Flutterwave payment gateway is not active or not fully configured.
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 16:27:17
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=200&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&ePaymentOption=Card&vPayMethod=Instant&SYSTEM_TYPE=APP&vCurrentTime=2026-04-09+16%3A29%3A46&CUS_APP_TYPE=Ride-Delivery-UberX&CUS_PACKAGE_TYPE=SHARK&CUS_PARENT_UFX_CATID=0&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"200","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","ePaymentOption":"Card","vPayMethod":"Instant","SYSTEM_TYPE":"APP","vCurrentTime":"2026-04-09 16:29:46","CUS_APP_TYPE":"Ride-Delivery-UberX","CUS_PACKAGE_TYPE":"SHARK","CUS_PARENT_UFX_CATID":"0","iServiceId":"12","PHPSESSID":"0c75e88732c9c6334f89c4bee9a089a2"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 200
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 200 GHS
+  After user ratio conversion: 200
+  After default ratio conversion: 200
+  Final Amount: 200 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":200,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"Flutterwave payment gateway is not active or not fully configured."}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: Flutterwave payment gateway is not active or not fully configured.
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 16:34:32
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=200&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&ePaymentOption=Card&vPayMethod=Instant&SYSTEM_TYPE=APP&vCurrentTime=2026-04-09+16%3A37%3A01&CUS_APP_TYPE=Ride-Delivery-UberX&CUS_PACKAGE_TYPE=SHARK&CUS_PARENT_UFX_CATID=0&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"200","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","ePaymentOption":"Card","vPayMethod":"Instant","SYSTEM_TYPE":"APP","vCurrentTime":"2026-04-09 16:37:01","CUS_APP_TYPE":"Ride-Delivery-UberX","CUS_PACKAGE_TYPE":"SHARK","CUS_PARENT_UFX_CATID":"0","iServiceId":"12","PHPSESSID":"b989bd938595d6a96b5bff9b9879598b"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 200
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 200 GHS
+  After user ratio conversion: 200
+  After default ratio conversion: 200
+  Final Amount: 200 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":200,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"Flutterwave payment gateway is not active or not fully configured."}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: Flutterwave payment gateway is not active or not fully configured.
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 16:34:58
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=200&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&ePaymentOption=Card&vPayMethod=Instant&SYSTEM_TYPE=APP&vCurrentTime=2026-04-09+16%3A37%3A27&CUS_APP_TYPE=Ride-Delivery-UberX&CUS_PACKAGE_TYPE=SHARK&CUS_PARENT_UFX_CATID=0&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"200","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","ePaymentOption":"Card","vPayMethod":"Instant","SYSTEM_TYPE":"APP","vCurrentTime":"2026-04-09 16:37:27","CUS_APP_TYPE":"Ride-Delivery-UberX","CUS_PACKAGE_TYPE":"SHARK","CUS_PARENT_UFX_CATID":"0","iServiceId":"12","PHPSESSID":"f9f12c630203b6e7f209eade9c731515"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 200
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 200 GHS
+  After user ratio conversion: 200
+  After default ratio conversion: 200
+  Final Amount: 200 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":200,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"Flutterwave payment gateway is not active or not fully configured."}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: Flutterwave payment gateway is not active or not fully configured.
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 16:44:25
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=400&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&ePaymentOption=Card&vPayMethod=Instant&SYSTEM_TYPE=APP&vCurrentTime=2026-04-09+16%3A46%3A54&CUS_APP_TYPE=Ride-Delivery-UberX&CUS_PACKAGE_TYPE=SHARK&CUS_PARENT_UFX_CATID=0&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"400","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","ePaymentOption":"Card","vPayMethod":"Instant","SYSTEM_TYPE":"APP","vCurrentTime":"2026-04-09 16:46:54","CUS_APP_TYPE":"Ride-Delivery-UberX","CUS_PACKAGE_TYPE":"SHARK","CUS_PARENT_UFX_CATID":"0","iServiceId":"12","PHPSESSID":"9b9635c37d89601c66f95a1f89d15530"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 400
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 400 GHS
+  After user ratio conversion: 400
+  After default ratio conversion: 400
+  Final Amount: 400 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":400,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"Flutterwave payment gateway is not active or not fully configured."}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: Flutterwave payment gateway is not active or not fully configured.
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 16:44:46
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=40&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"40","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","iServiceId":"12"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 40
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 40 GHS
+  After user ratio conversion: 40
+  After default ratio conversion: 40
+  Final Amount: 40 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":40,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"Flutterwave payment gateway is not active or not fully configured."}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: Flutterwave payment gateway is not active or not fully configured.
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 16:48:50
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=40&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"40","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","iServiceId":"12"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 40
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 40 GHS
+  After user ratio conversion: 40
+  After default ratio conversion: 40
+  Final Amount: 40 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":40,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"Flutterwave payment gateway is not active or not fully configured."}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: Flutterwave payment gateway is not active or not fully configured.
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 16:51:57
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=40&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"40","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","iServiceId":"12"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 40
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 40 GHS
+  After user ratio conversion: 40
+  After default ratio conversion: 40
+  Final Amount: 40 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":40,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"Flutterwave payment gateway is not active or not fully configured."}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: Flutterwave payment gateway is not active or not fully configured.
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 17:06:14
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=40&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"40","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","iServiceId":"12"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 40
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 40 GHS
+  After user ratio conversion: 40
+  After default ratio conversion: 40
+  Final Amount: 40 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":40,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"Flutterwave payment gateway is not active or not fully configured."}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: Flutterwave payment gateway is not active or not fully configured.
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 17:39:46
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=40&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"40","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","iServiceId":"12"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 40
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 40 GHS
+  After user ratio conversion: 40
+  After default ratio conversion: 40
+  Final Amount: 40 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":40,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"Flutterwave payment gateway is not active or not fully configured."}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: Flutterwave payment gateway is not active or not fully configured.
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 17:40:32
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=200&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&ePaymentOption=Card&vPayMethod=Instant&SYSTEM_TYPE=APP&vCurrentTime=2026-04-09+17%3A43%3A01&CUS_APP_TYPE=Ride-Delivery-UberX&CUS_PACKAGE_TYPE=SHARK&CUS_PARENT_UFX_CATID=0&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"200","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","ePaymentOption":"Card","vPayMethod":"Instant","SYSTEM_TYPE":"APP","vCurrentTime":"2026-04-09 17:43:01","CUS_APP_TYPE":"Ride-Delivery-UberX","CUS_PACKAGE_TYPE":"SHARK","CUS_PARENT_UFX_CATID":"0","iServiceId":"12","PHPSESSID":"3ddbd916ab77fec6dcd680f439f2467c"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 200
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 200 GHS
+  After user ratio conversion: 200
+  After default ratio conversion: 200
+  Final Amount: 200 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":200,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"Flutterwave payment gateway is not active or not fully configured."}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: Flutterwave payment gateway is not active or not fully configured.
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 17:59:30
+URL: /assets/libraries/webview/flutterwave/index_sdk.php
+Params: {"_ga":"GA1.1.436116359.1775061197","__stripe_mid":"c73ac357-0212-40e7-ae4d-d2a7984f783606405b","PHPSESSID":"6acc458169ec44130b18ccaa9b25a5b5","_ga_D6Z5GX3WJP":"GS2.1.s1775748521$o35$g1$t1775752878$j59$l0$h0"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: 
+  GeneralMemberId: 
+  GeneralUserType: 
+  Amount: 1
+  Session ID: ...
+
+[STEP 6] Validating session...
+  ✗ SESSION VALIDATION FAILED
+    tSessionId empty: YES
+    GeneralMemberId empty: YES
+    GeneralUserType empty: YES
